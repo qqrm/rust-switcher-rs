@@ -36,7 +36,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run actionlint
-        uses: devops-actions/actionlint@ec02b36684b2f574f1d219ad0a43b082e46bf3e4
+        uses: devops-actions/actionlint@216abcda9203ffeaeb953db1b151c94e1927c5bf
 
   zizmor:
     name: zizmor
@@ -47,7 +47,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run zizmor
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1
         with:
           advanced-security: false
           min-severity: medium
